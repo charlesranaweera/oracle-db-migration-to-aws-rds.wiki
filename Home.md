@@ -1,1 +1,1 @@
-Welcome to the oracle-db-migration-to-aws-rds wiki!
+Welcome to this wiki by Charles Ranaweera.
